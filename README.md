@@ -12,7 +12,8 @@ Nuclear Option 的 BepInEx 5 插件：给 [Torpedo 模组](https://github.com/So
 | HT-200 'Hammerhead' | 重型鱼雷 | ALCM-450（`CruiseMissile1`） |
 | NT-2 'Megalodon' | 20 kt 核鱼雷 | ALND-4（`CruiseMissile20kt`） |
 
-> 本仓库只包含插件源码。模型、贴图和图标等美术资源不在仓库里，随模组成品包另行发布。
+> 本仓库只包含插件源码。编译好的 DLL 和模型、贴图、图标等美术资源打包在
+> [Releases](https://github.com/worldfish5212-design/NuclearOption-TorpedoVisuals/releases) 的 `TorpedoVisuals.zip` 里。
 
 ## 功能
 
@@ -49,7 +50,8 @@ powershell -ExecutionPolicy Bypass -File build.ps1 -GameDir "<Nuclear Option 安
 
 ## 安装
 
-前置：BepInEx 5 和 Torpedo 模组。把编译出的 DLL 和美术资源按下面的结构放好：
+前置：BepInEx 5 和 Torpedo 模组。从 [Releases](https://github.com/worldfish5212-design/NuclearOption-TorpedoVisuals/releases/latest)
+下载 `TorpedoVisuals.zip`，解压到 `BepInEx\plugins\TorpedoVisuals\`，得到下面的结构：
 
 ```
 Nuclear Option\BepInEx\plugins\TorpedoVisuals\
@@ -86,14 +88,15 @@ Nuclear Option\BepInEx\plugins\TorpedoVisuals\
 
 ## 许可
 
-插件源码以 [MIT 许可](LICENSE) 发布。美术资源不在本仓库内，不受此许可覆盖。
+插件源码以 [MIT 许可](LICENSE) 发布。Release 压缩包里的美术资源不受此许可覆盖。
 
 ## English
 
 A client-side BepInEx 5 plugin for Nuclear Option. It gives the four torpedoes of the
 [Torpedo mod](https://github.com/SonPamungkas/torpedo) their own models, textures and weapon icons instead of the
 stock missile models they borrow; gameplay, colliders and networking are untouched.
-This repository holds the plugin source only — the model and texture assets ship separately with the mod package.
-Build with `build.ps1` (Windows' built-in .NET Framework `csc.exe` and a game install with BepInEx 5), then put
-`TorpedoVisuals.dll` and the `assets` folder into `BepInEx\plugins\TorpedoVisuals\`.
-The plugin source is released under the [MIT License](LICENSE); the art assets are not part of this repository.
+This repository holds the plugin source only; the built DLL and the model and texture assets are in
+`TorpedoVisuals.zip` on the [Releases](https://github.com/worldfish5212-design/NuclearOption-TorpedoVisuals/releases) page.
+To install, unzip it into `BepInEx\plugins\TorpedoVisuals\` (requires BepInEx 5 and the Torpedo mod).
+To build the DLL yourself, run `build.ps1` (Windows' built-in .NET Framework `csc.exe` and a game install with BepInEx 5).
+The plugin source is released under the [MIT License](LICENSE); the art assets in the release package are not covered by it.

@@ -19,6 +19,15 @@ using HarmonyLib;
 using UnityEngine;
 using UnityEngine.Rendering;
 
+// The DLL's own version follows the plugin version: mod registries such as NOMNOM expect a release's
+// version to match the version in the DLL metadata.
+[assembly: System.Reflection.AssemblyTitle("Torpedo Visuals")]
+[assembly: System.Reflection.AssemblyDescription("Dedicated models for the four torpedoes of the Torpedo mod (neutral.torpedo)")]
+[assembly: System.Reflection.AssemblyProduct("Torpedo Visuals")]
+[assembly: System.Reflection.AssemblyCopyright("Copyright (c) 2026 worldfish5212-design")]
+[assembly: System.Reflection.AssemblyVersion(TorpedoVisuals.TorpedoVisualsPlugin.PluginVersion)]
+[assembly: System.Reflection.AssemblyFileVersion(TorpedoVisuals.TorpedoVisualsPlugin.PluginVersion)]
+
 namespace TorpedoVisuals
 {
     /// <summary>One torpedo type: what it replaces and the assets it uses.</summary>
