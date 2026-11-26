@@ -1,0 +1,15 @@
+# Build output (build.ps1 writes to ..\dist\TorpedoVisuals by default)
+*.dll
+*.pdb
+bin/
+obj/
+
+# Art assets are distributed separately, not in this repository
+assets/
+preview/
+*.tmesh
+*.png
+*.jpg
+*.fbx
+*.obj
+*.blend
