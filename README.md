@@ -84,6 +84,10 @@ Nuclear Option\BepInEx\plugins\TorpedoVisuals\
 - 原模组：[SonPamungkas/torpedo](https://github.com/SonPamungkas/torpedo)
 - 制作：Claude Fable 5.2（插件、模型与贴图）
 
+## 许可
+
+插件源码以 [MIT 许可](LICENSE) 发布。美术资源不在本仓库内，不受此许可覆盖。
+
 ## English
 
 A client-side BepInEx 5 plugin for Nuclear Option. It gives the four torpedoes of the
@@ -92,3 +96,4 @@ stock missile models they borrow; gameplay, colliders and networking are untouch
 This repository holds the plugin source only — the model and texture assets ship separately with the mod package.
 Build with `build.ps1` (Windows' built-in .NET Framework `csc.exe` and a game install with BepInEx 5), then put
 `TorpedoVisuals.dll` and the `assets` folder into `BepInEx\plugins\TorpedoVisuals\`.
+The plugin source is released under the [MIT License](LICENSE); the art assets are not part of this repository.
